@@ -32,5 +32,7 @@ Our research integrates **chemical biology**, **large-scale *in silico* screenin
 * **Patient-Derived Organoid Platform for Precision Oncology:** We develop patient-derived organoid platforms to functionally evaluate cancer drug responses directly on patient-specific tumor models. Tumor biopsies from selected solid cancers are used to generate and characterize organoids preserving original genetic and phenotypic hallmarks, enabling systematic testing of approved small molecules, targeted therapies, and biologics.
 * **Gene Editing & Protein-DNA Interface Engineering:** We engineer CRISPR/Cas9 systems and protein-DNA interfaces to interrogate target dependencies and develop next-generation functional genomics tools.
 
+* **TrChemAtlas (Turkish Chemical Space & Cheminformatics):** We curate and map 44 years (1983–2026) of synthetic organic and medicinal chemistry from 7,945 Turkish dissertations into an open-science multimodal atlas featuring interactive 2D chemical space exploration, dark chemical space discovery, and downloadable 3D conformer libraries (<a href="https://kocabaslab.github.io/TrChemAtlas/" target="_blank">Interactive Portal</a> | <a href="https://github.com/kocabaslab/TrChemAtlas" target="_blank">GitHub Repository</a>).
+
 ### Join the Lab
 We are actively recruiting motivated **M.Sc. and Ph.D. students** through the Boğaziçi University MBG graduate program, as well as undergraduate researchers. Prospective members are encouraged to reach out with a brief CV and research statement.

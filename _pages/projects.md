@@ -7,6 +7,29 @@ nav: true
 nav_order: 2
 ---
 
+## Open-Science Platforms & Databases
+
+<div class="table-responsive">
+<table class="table table-sm table-borderless">
+  <thead>
+    <tr>
+      <th scope="col" style="width: 5%">#</th>
+      <th scope="col" style="width: 45%">Platform / Initiative</th>
+      <th scope="col" style="width: 25%">Scope &amp; Resources</th>
+      <th scope="col" style="width: 25%">Access</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">1</th>
+      <td><strong>TrChemAtlas</strong> — Multimodal Cheminformatics Atlas of Turkish Chemistry Dissertations (1983–2026)</td>
+      <td>&gt;70,000 curated compounds, 66.4% Dark Chemical Space, 2D SVG &amp; 3D SDF conformer libraries</td>
+      <td><a href="https://kocabaslab.github.io/TrChemAtlas/" target="_blank">2D Chemical Space Portal</a><br><a href="https://github.com/kocabaslab/TrChemAtlas" target="_blank">GitHub Repository</a></td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
 ## Active Grants
 
 <div class="table-responsive">
