@@ -10,8 +10,8 @@ nav_order: 3
 **TrChemAtlas** is an open-science multimodal cheminformatics platform developed by the **Organoid and Drug Discovery Laboratory (ODD Lab)** at Boğaziçi University to recover, standardize, and map 44 years (1983–2026) of synthetic organic and medicinal chemistry research from **7,945 Turkish graduate dissertations**.
 
 <div class="my-4">
-  <a href="https://github.io" target="_blank" class="btn btn-primary btn-sm mr-2">Launch 2D Chemical Space Portal</a>
-  <a href="https://github.com" target="_blank" class="btn btn-outline-primary btn-sm">GitHub Repository &amp; Pipeline</a>
+  <a href="https://kocabaslab.github.io/TrChemAtlas/" target="_blank" class="btn btn-primary btn-sm mr-2">Launch 2D Chemical Space Portal</a>
+  <a href="https://github.com/kocabaslab/TrChemAtlas" target="_blank" class="btn btn-outline-primary btn-sm">GitHub Repository &amp; Pipeline</a>
 </div>
 
 ### Key Dataset & Discovery Highlights
